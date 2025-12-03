@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "flowbite": "^4.0.1"
+  },
+  "devDependencies": {
+    "daisyui": "^5.5.5"
+  }
+}
